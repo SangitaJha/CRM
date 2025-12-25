@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CRM/static/css/main.3f134d50.css",
+    "main.js": "/CRM/static/js/main.504344ce.js",
+    "static/js/453.117b0875.chunk.js": "/CRM/static/js/453.117b0875.chunk.js",
+    "index.html": "/CRM/index.html",
+    "main.3f134d50.css.map": "/CRM/static/css/main.3f134d50.css.map",
+    "main.504344ce.js.map": "/CRM/static/js/main.504344ce.js.map",
+    "453.117b0875.chunk.js.map": "/CRM/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3f134d50.css",
+    "static/js/main.504344ce.js"
+  ]
+}
