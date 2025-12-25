@@ -1,0 +1,32 @@
+# Node / JS
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Frontend
+my-app/node_modules/
+my-app/.env
+my-app/.cache/
+my-app/build/
+
+# Legacy frontend folder
+frontend/node_modules/
+frontend/.env
+frontend/build/
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/.cache/
+
+# Logs
+logs/
+*.log
+
+# Testing / Coverage
+coverage/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
